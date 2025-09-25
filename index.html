@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday!</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Happy Birthday, Dear! 🎂</h1>
+
+    <!-- Cake -->
+    <div id="cake" class="cake" aria-hidden="false">
+      <div class="frosting"></div>
+      <div class="candles">
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+      </div>
+    </div>
+
+    <p class="instruction">🎤 Blow into your microphone to blow out the candles!</p>
+    <button id="test-blow-btn" class="test-btn hidden">Simulate Blow (for testing)</button>
+
+    <!-- Envelope section (hidden until after blow) -->
+    <div id="envelope-section" class="hidden">
+      <div class="envelope-wrapper">
+        <div id="envelope" class="envelope close" aria-hidden="true">
+          <div class="front flap"></div>
+          <div class="front pocket"></div>
+
+          <!-- letter: hidden by translateY until envelope.open -->
+          <div class="letter" id="letter">
+            <p class="letter-emoji">Happy birthday, dear!</p>
+            <div class="letter-body">
+              <p>Praying that God will grant all your hearts desires. Andito lang ako palagi kahit lagi
+                 tayong naga away. I love you so muchhh! Keep pushing that dream my future Coasguardian.🥰💙</p>
+              <p>With love, rch</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="open-btn">OPEN</button>
+        <button id="close-btn" class="hidden">CLOSE</button>
+      </div>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div id="hearts-container" aria-hidden="true"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
